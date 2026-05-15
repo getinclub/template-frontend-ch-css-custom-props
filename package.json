@@ -1,0 +1,7 @@
+{
+  "name": "frontend-challenge",
+  "private": true,
+  "type": "module",
+  "scripts": { "check": "node scripts/check.mjs" },
+  "devDependencies": { "cheerio": "^1.0.0" }
+}
